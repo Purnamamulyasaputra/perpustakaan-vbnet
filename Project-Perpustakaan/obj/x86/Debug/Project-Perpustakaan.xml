@@ -1,0 +1,256 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Project-Perpustakaan
+</name>
+</assembly>
+<members>
+<member name="P:Project_Perpustakaan.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Project_Perpustakaan.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:Project_Perpustakaan.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_anggotaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_bukuDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_detail_pinjamDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_petugasDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_pinjamDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_anggotaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_bukuRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_detail_pinjamRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_petugasRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_pinjamRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_anggotaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_bukuRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_detail_pinjamRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_petugasRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet.tb_pinjamRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.tb_anggotaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.tb_bukuTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.tb_detail_pinjamTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.tb_petugasTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.tb_pinjamTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(Project_Perpustakaan.dbperpustakaanDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(Project_Perpustakaan.dbperpustakaanDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(Project_Perpustakaan.dbperpustakaanDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.UpdateAll(Project_Perpustakaan.dbperpustakaanDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaanDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_anggotaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_bukuDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_detail_pinjamDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_petugasDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_pinjamDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_anggotaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_bukuRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_detail_pinjamRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_petugasRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_pinjamRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_anggotaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_bukuRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_detail_pinjamRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_petugasRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet.tb_pinjamRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.tb_anggotaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.tb_bukuTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.tb_detail_pinjamTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.tb_petugasTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.tb_pinjamTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(Project_Perpustakaan.dbperpustakaan2DataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(Project_Perpustakaan.dbperpustakaan2DataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(Project_Perpustakaan.dbperpustakaan2DataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.UpdateAll(Project_Perpustakaan.dbperpustakaan2DataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Project_Perpustakaan.dbperpustakaan2DataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+</members>
+</doc>

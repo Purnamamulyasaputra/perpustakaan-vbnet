@@ -1,0 +1,38 @@
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.exe
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.pdb
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.xml
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.HalamanUtama.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Login.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Resources.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.vbproj.GenerateResource.Cache
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.exe
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.xml
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.pdb
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Data_Anggota.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Data_Buku.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Peminjaman_Buku.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.vbprojResolveAssemblyReference.cache
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Daftar_Petugas.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Laporan.resources
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.exe.config
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\RdlCompile.cache
+C:\Users\LENOVO\documents\visual studio 2010\Projects\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\RdlCompile.compiled
+D:\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.exe.config
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.exe
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.xml
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.pdb
+D:\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.exe
+D:\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.pdb
+D:\Project-Perpustakaan\Project-Perpustakaan\bin\Debug\Project-Perpustakaan.xml
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.vbprojResolveAssemblyReference.cache
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Daftar_Petugas.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Data_Anggota.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Data_Buku.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.HalamanUtama.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Laporan.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Login.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Resources.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project_Perpustakaan.Peminjaman_Buku.resources
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\Project-Perpustakaan.vbproj.GenerateResource.Cache
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\RdlCompile.cache
+D:\Project-Perpustakaan\Project-Perpustakaan\obj\x86\Debug\RdlCompile.compiled
